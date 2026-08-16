@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi y'all, I'm CIBER11. 😄
 
-<!--
-**CIBER11/CIBER11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## A bit about me:
+I'm a Venezuelan passionate web developer. I'm Christian. I love languages a lot and nowadays I'm learning English, Italian and Portuguese.
 
-Here are some ideas to get you started:
+## Technologies:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently [August 2026], I use vanilla HTML, CSS and JS and for Back-End I use vanilla PHP.
+
+## Learning:
+
+I'm learning React.js and soon Laravel. I'm also learning French soon after reaching a good level in my other languages.
+
+And that's all for now. Thanks for reading! :D
